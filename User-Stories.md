@@ -117,39 +117,23 @@ As a User, I would like to see at least basic styling on the signup and login fo
 - [ ] Sign up and Login forms have been styled appropriately.
 
 
+# MVP 1 - Creating/Editing/Deleting Public Servers
+
+
 ## User Story 11
-***Home Server, Direct Messages and Friends View***
-
-**User Story:**
-As a Logged In User, I can see a list of Servers, Direct Messages, and friends upon first logging in
-
-**Acceptance Criteria**
-- [ ] A white banner and purple-colored logo will be visible on the top-left, indicating I am currently on the Home Server. (Other servers will be listed vertically below the Home Server icon, if they exist)
-- [ ] A list of Direct Messages appears on the left (to the right of the Server list) which includes any Direct Messages I've had with any friends
-- [ ] A list of friends appears on the middle (to the right of the Direct Messages) which displays all friends
-- [ ] On each friend row, icons will be visible to the right for a chat box and vertical ellipses (settings)
-- [ ] When clicking the chat box icon, I can start a new Direct Message with that friend
-- [ ] When clicking the ellipses, I can remove that friend from my friend's list
-- [ ] When clicking the friend row itself, it automatically opens a chat screen between me and that user, with any historical chats showing in descending order from least recent to most recent.
-- [ ] On the Home Server friend's list, a green Add Friend button will appear at the top
-- [ ] When clicking the Add Friend button, the Friends List converts to a search field, which can be used to search all Users. Clicking Add Friend will automatically add that user as a friend of the current user, and the current user as a friend of that user (two way relationship)
-
-
-## User Story 12
 ***Creating a New Server***
 
 **User Story:**
-As a Logged In User, I can create a new Discourse Server which can be used to chat with multiple users that have been invited to that Discourse Server
+As a Logged In User, I can create a new Public Discourse Server which can be used to chat with any user
 
 **Acceptance Criteria**
 - [ ] A circular plus button will appear at the bottom of the servers list on the left of the application
 - [ ] When clicking the plus button, a modal will appear to enter a Server Name, and upload an optional picture to represent the Server in your Server List
 - [ ] Without adding a picture, the default representation of a Server will be the Server's Name's first initials on a grey background
-- [ ] Once created, the new Server will appear at the top of the Server List, but below the Home Server
-- [ ] By default, a newly created Server will contain one text channel, named "general"
+- [ ] Once created, the new Server will appear at the top of the Server List
 
 
-## User Story 13
+## User Story 12
 ***Editing/Deleting a Server - Overview and Delete Server***
 
 **User Story:**
@@ -165,7 +149,10 @@ As a Logged In User, I can edit a Discourse Server which I own
 - [ ] This modal will require the user to enter the Discourse Server Name in an input field before the Delete Server button becomes active
 
 
-## User Story 14
+# MVP 2 - Creating/Editing/Deleting Text Channels on a Public Server
+
+
+## User Story 13
 ***Viewing a New Server's Channels and Creating New Channels***
 
 **User Story:**
@@ -177,7 +164,7 @@ As a Logged In User, I can create new channels on a server
 - [ ] After saving, a new Text Channel will appear at the bottom of the Text Channels list
 
 
-## User Story 15
+## User Story 14
 ***Editing/Deleting Channels***
 
 **User Story:**
@@ -193,11 +180,53 @@ As a Logged In User, I can edit channels that belong to Servers that I own
 - [ ] Clicking Delete Channel in this modal will remove the channel from the Server
 
 
+# Stretch - MVP 3 - Direct Message with Any User
+
+
+## User Story 15
+***Home Server/Direct Messages***
+
+**User Story:**
+As a Logged In User, I can see a default Home Server that sits above the list of Public Servers. The Home Server holds a list of Direct Messages with any user the current user has previously messaged
+
+**Acceptance Criteria**
+- [ ] A white banner and purple-colored logo will be visible on the top-left, indicating I am currently on the Home Server. (Other servers will be listed vertically below the Home Server icon, if they exist)
+- [ ] A list of Direct Messages appears on the left (to the right of the Server list) which includes any Direct Messages I've had with any user, represented by that user's profile picture and username
+- [ ] Clicking any of these rows in the Direct Message column will open the Direct Message chat between the current user and that user
+- [ ] The DM chat will show the user's username I'm chatting with at the top, and any historical messages in descending order from least recent to most recent
+- [ ] Hovering over any of your own messages will show an Edit Icon and Delete icon
+- [ ] Clicking the Edit Icon will open an input box with the message prefilled, which can be changed to any other content
+- [ ] Clicking the Delete Icon will open a confirmation box, which confirms whether the user wants to delete that message
+- [ ] Confirming the delete will remove that message from the chat
+
+
+# Stretch - MVP 4 - Friendships
+
+
+## User Story
+***Friendships***
+
+**User Story:**
+As a logged In User, I can see a list of Friends within the Home Server
+
+**Acceptance Criteria**
+- [ ] A list of friends appears on the middle (to the right of the Direct Messages) which displays all friends
+- [ ] On each friend row, icons will be visible to the right for a chat box and vertical ellipses (settings)
+- [ ] When clicking the chat box icon, I can start a new Direct Message with that friend
+- [ ] When clicking the ellipses, I can remove that friend from my friend's list
+- [ ] When clicking the friend row itself, it automatically opens a chat screen between me and that user, with any historical chats showing in descending order from least recent to most recent.
+- [ ] On the Home Server friend's list, a green Add Friend button will appear at the top
+- [ ] When clicking the Add Friend button, the Friends List converts to a search field, which can be used to search all Users. Clicking Add Friend will automatically add that user as a friend of the current user, and the current user as a friend of that user (two way relationship)
+
+
+# Stretch - MVP 5 - Private Servers with User Lists and Invites
+
+
 ## User Story 16
 ***Inviting/Removing Users From A Server***
 
 **User Story:**
-As a Logged In User with an owned Server, I can invite friends to the server so they can chat in any channel
+As a Logged In User, I can create a private Server, and invite specific friends to that server so they can chat in any channel in that Server
 
 **Acceptance Criteria**
 - [ ] An add friend icon will appear to the left of each Text Channel's settings icon
