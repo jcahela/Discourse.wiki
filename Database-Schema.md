@@ -1,6 +1,6 @@
 ![DB Schema]()
 
-## `Followers`
+## `Users`
 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
