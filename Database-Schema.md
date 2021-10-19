@@ -1,4 +1,4 @@
-![DB Schema]()
+![DB Schema](https://cdn.discordapp.com/attachments/886336420552269847/900104348212789268/unknown.png)
 
 ## `Users`
 
@@ -12,5 +12,42 @@
 | createdAt      | datetime  | not null                  |
 | updatedAt      | datetime  | not null                  |
 
-`followerId` references `Users.id`
-`followedId` references `Users.id`
+## `servers`
+
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| ownerId        | integer   | not null                  |
+| name           | string    | not null                  |
+| serverPicture  | string    |                           |
+| createdAt      | datetime  | not null                  |
+| updatedAt      | datetime  | not null                  |
+
+`ownerId` references `Users.id`
+
+## `channels`
+
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| serverId       | integer   | not null                  |
+| name           | string    | not null                  |
+| topic          | string    |                           |
+| createdAt      | datetime  | not null                  |
+| updatedAt      | datetime  | not null                  |
+
+`serverId` references `servers.id`
+
+## `messages`
+
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| content        | string    | not null                  |
+| userId         | integer   | not null                  |
+| channelId      | integer   |                           |
+| createdAt      | datetime  | not null                  |
+| updatedAt      | datetime  | not null                  |
+
+`userId` references `users.id`
+`channelId` references `channels.id`
