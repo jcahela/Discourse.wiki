@@ -39,9 +39,6 @@ Server Page - Create New Server:
 Server Page - Create New Server Errors - Blank Name:
 ![Server Page Create New Server Errors](https://cdn.discordapp.com/attachments/886336420552269847/900090722894630943/Server_Page_-_Create_New_Server_Errors_Blank.png)
 
-Server Page - Server Options:
-![Server Page Server Options](https://cdn.discordapp.com/attachments/886336420552269847/900090961860894790/Server_Page_-_Server_Options.png)
-
 Server Options Overlay:
 ![Server Options Overlay](https://cdn.discordapp.com/attachments/886336420552269847/900091060812906527/Server_Options_Overlay.png)
 
@@ -59,6 +56,18 @@ Server Page - Create New Channel:
 
 Server Page - Create New Channel Errors - Blank Name:
 ![Server Options Create New Channel](https://cdn.discordapp.com/attachments/886336420552269847/900091968225423390/Server_Page_-_Create_New_Channel_Errors_Blank.png)
+
+Channel Page - Add New Message:
+![Channel Page Add New Message](https://cdn.discordapp.com/attachments/899785466960810039/900124261358919680/Channel_Feed_-_Adding_Comments.png)
+
+Channel Page - Hover Message:
+![Channel Page Hover Message](https://cdn.discordapp.com/attachments/899785466960810039/900124284817641472/Channel_Feed_-_Hovering_over_owned_comment.png)
+
+Channel Page - Edit Message:
+![Channel Page Edit Message](https://cdn.discordapp.com/attachments/899785466960810039/900124381970300978/Channel_Feed_-_Editing_a_Comment.png)
+
+Channel Page - Delete Message Modal:
+![Channel Page Delete Message](https://cdn.discordapp.com/attachments/899785466960810039/900124263221194812/Channel_Feed_-_Deleting_Comments.png)
 
 Channel Options Overlay:
 ![Channel Options Overlay](https://cdn.discordapp.com/attachments/886336420552269847/900092221657858078/Channel_Options_Overlay.png)
