@@ -50,4 +50,5 @@
 | updatedAt      | datetime  | not null                  |
 
 `userId` references `users.id`
+
 `channelId` references `channels.id`
