@@ -19,7 +19,7 @@ Login Page Errors - Incorrect Password:
 ![Login Page Errors Incorrect Password](https://cdn.discordapp.com/attachments/886336420552269847/900089433175507034/Login_Page_-_Errors_Incorrect_Password.png)
 
 Signup Page:
-![Signup Page](https://cdn.discordapp.com/attachments/886336420552269847/900089621424271400/Signup_Page.png)
+![Signup Page](https://cdn.discordapp.com/attachments/886336420552269847/900095893963931688/Signup_Page.png)
 
 Signup Page Errors - Email/Username Already Exists:
 ![Signup Page Errors Email Username Already Exists](https://cdn.discordapp.com/attachments/886336420552269847/900089770422702080/Signup_Page_-_Errors_Email-Username_already_exists.png)
