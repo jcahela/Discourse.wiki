@@ -180,10 +180,32 @@ As a Logged In User, I can edit channels that belong to Servers that I own
 - [ ] Clicking Delete Channel in this modal will remove the channel from the Server
 
 
-# Stretch - MVP 3 - Direct Message with Any User
+# MVP 3 - Adding/Editing/Deleting Messages to Channels
 
 
 ## User Story 15
+***Adding/Editing/Deleting Messages***
+
+**User Story**
+As a logged in user, I can add, edit, and delete messages that I make on channels
+
+**Acceptance Criteria**
+- [ ] At the bottom of a channel page on a server, an input box will be visible to enter a comment
+- [ ] Adding text to the input box then clicking enter will cause it to be displayed in the channel feed
+- [ ] Hovering over a message made by the current user will show edit and delete icons
+- [ ] Clicking the edit button will open an input box where that message once was, with the message in the input box prefilled. 
+- [ ] Below this input box will be 'cancel' and 'save' buttons
+- [ ] I can edit the input box with any other text, then click 'save' to save
+- [ ] I can click 'cancel' to cancel the edit and revert the message back to its original view
+- [ ] If I attempt to delete all input then save, it will say I cannot submit an empty comment
+- [ ] Clicking the delete icon while hovering over a comment I've made will open a delete comment modal asking if I want to delete that message
+- [ ] Clicking confirm will delete the message, and clicking cancel will remove the delete modal.
+
+
+# Stretch - MVP 3 - Direct Message with Any User
+
+
+## User Story 16
 ***Home Server/Direct Messages***
 
 **User Story:**
@@ -203,7 +225,7 @@ As a Logged In User, I can see a default Home Server that sits above the list of
 # Stretch - MVP 4 - Friendships
 
 
-## User Story
+## User Story 17
 ***Friendships***
 
 **User Story:**
@@ -222,7 +244,7 @@ As a logged In User, I can see a list of Friends within the Home Server
 # Stretch - MVP 5 - Private Servers with User Lists and Invites
 
 
-## User Story 16
+## User Story 18
 ***Inviting/Removing Users From A Server***
 
 **User Story:**
