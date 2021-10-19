@@ -190,7 +190,7 @@ As a Logged In User, I can edit channels that belong to Servers that I own
 As a logged in user, I can add messages on channels
 
 **Acceptance Criteria**
-- [ ] At the bottom of a channel page on a server, an input box will be visible to enter a comment
+- [ ] At the bottom of a channel page on a server, an input box will be visible to enter a message
 - [ ] Adding text to the input box then clicking enter will cause it to be displayed in the channel feed
 
 
@@ -206,8 +206,8 @@ As a logged in user, I can edit and delete messages I've made on channels
 - [ ] Below this input box will be 'cancel' and 'save' buttons
 - [ ] I can edit the input box with any other text, then click 'save' to save
 - [ ] I can click 'cancel' to cancel the edit and revert the message back to its original view
-- [ ] If I attempt to delete all input then save, it will say I cannot submit an empty comment
-- [ ] Clicking the delete icon while hovering over a comment I've made will open a delete comment modal asking if I want to delete that message
+- [ ] If I attempt to delete all input then save, it will say I cannot submit an empty message
+- [ ] Clicking the delete icon while hovering over a message I've made will open a delete message modal asking if I want to delete that message
 - [ ] Clicking confirm will delete the message, and clicking cancel will remove the delete modal.
 
 
