@@ -5,8 +5,10 @@
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| followerId     | integer   | not null, unique          |
-| followedId     | integer   | not null, unique          |
+| username       | string    | not null, unique          |
+| email          | string    | not null, unique          |
+| hashedPassword | string    | not null                  |
+| profilePicture | string    |                           |
 | createdAt      | datetime  | not null                  |
 | updatedAt      | datetime  | not null                  |
 
