@@ -28,10 +28,10 @@ Signup Page Errors - Password Fields Don't Match:
 ![Signup Page Errors Password Fields Don't Match](https://cdn.discordapp.com/attachments/886336420552269847/900090025629343754/Signup_Page_-_Errors_Password_Field_Dont_Match.png)
 
 Server Page:
-![Server Page](https://cdn.discordapp.com/attachments/886336420552269847/900090284778602666/Server_Page.png)
+![Server Page](https://cdn.discordapp.com/attachments/886336420552269847/900118310258102272/Server_Page.png)
 
 Server Page - Server Options:
-![Server Page Server Options](https://cdn.discordapp.com/attachments/886336420552269847/900090379989286963/Server_Page_-_Server_Options.png)
+![Server Page Server Options](https://cdn.discordapp.com/attachments/886336420552269847/900118333041565708/Server_Page_-_Server_Options.png)
 
 Server Page - Create New Server:
 ![Server Page Create New Server](https://cdn.discordapp.com/attachments/886336420552269847/900090614551576576/Server_Page_-_Create_New_Server.png)
