@@ -184,14 +184,23 @@ As a Logged In User, I can edit channels that belong to Servers that I own
 
 
 ## User Story 15
-***Adding/Editing/Deleting Messages***
+***Adding Messages***
 
-**User Story**
-As a logged in user, I can add, edit, and delete messages that I make on channels
+**User Story:**
+As a logged in user, I can add messages on channels
 
 **Acceptance Criteria**
 - [ ] At the bottom of a channel page on a server, an input box will be visible to enter a comment
 - [ ] Adding text to the input box then clicking enter will cause it to be displayed in the channel feed
+
+
+## User Story 16
+***Editing/Deleting Messages on a Channel***
+
+**User Story:**
+As a logged in user, I can edit and delete messages I've made on channels
+
+**Acceptance Criteria**
 - [ ] Hovering over a message made by the current user will show edit and delete icons
 - [ ] Clicking the edit button will open an input box where that message once was, with the message in the input box prefilled. 
 - [ ] Below this input box will be 'cancel' and 'save' buttons
@@ -202,10 +211,10 @@ As a logged in user, I can add, edit, and delete messages that I make on channel
 - [ ] Clicking confirm will delete the message, and clicking cancel will remove the delete modal.
 
 
-# Stretch - MVP 3 - Direct Message with Any User
+# Stretch - MVP 4 - Direct Message with Any User
 
 
-## User Story 16
+## User Story 17
 ***Home Server/Direct Messages***
 
 **User Story:**
@@ -222,10 +231,10 @@ As a Logged In User, I can see a default Home Server that sits above the list of
 - [ ] Confirming the delete will remove that message from the chat
 
 
-# Stretch - MVP 4 - Friendships
+# Stretch - MVP 5 - Friendships
 
 
-## User Story 17
+## User Story 18
 ***Friendships***
 
 **User Story:**
@@ -241,10 +250,10 @@ As a logged In User, I can see a list of Friends within the Home Server
 - [ ] When clicking the Add Friend button, the Friends List converts to a search field, which can be used to search all Users. Clicking Add Friend will automatically add that user as a friend of the current user, and the current user as a friend of that user (two way relationship)
 
 
-# Stretch - MVP 5 - Private Servers with User Lists and Invites
+# Stretch - MVP 6 - Private Servers with User Lists and Invites
 
 
-## User Story 18
+## User Story 19
 ***Inviting/Removing Users From A Server***
 
 **User Story:**
